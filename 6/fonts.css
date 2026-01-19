@@ -1,0 +1,75 @@
+/* Neuland Grotesk Font Family Definitions */
+
+@font-face {
+    font-family: 'font-neuland-grotesk-light';
+    src: url('fonts/NeulandGrotesk-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'font-neuland-grotesk-regular';
+    src: url('fonts/NeulandGrotesk-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'font-neuland-grotesk-bold';
+    src: url('fonts/NeulandGrotesk-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'font-neuland-grotesk-condensedlight';
+    src: url('fonts/NeulandGrotesk-CondensedLight.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'font-neuland-grotesk-condensedregular';
+    src: url('fonts/NeulandGrotesk-CondensedRegular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'font-neuland-grotesk-condensedbold';
+    src: url('fonts/NeulandGrotesk-CondensedBold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* CSS Classes for Direct Use in HTML */
+
+.font-neuland-grotesk-light {
+    font-family: 'font-neuland-grotesk-light', sans-serif;
+}
+
+.font-neuland-grotesk-regular {
+    font-family: 'font-neuland-grotesk-regular', sans-serif;
+}
+
+.font-neuland-grotesk-bold {
+    font-family: 'font-neuland-grotesk-bold', sans-serif;
+}
+
+.font-neuland-grotesk-condensedlight {
+    font-family: 'font-neuland-grotesk-condensedlight', sans-serif;
+}
+
+.font-neuland-grotesk-condensedregular {
+    font-family: 'font-neuland-grotesk-condensedregular', sans-serif;
+}
+
+.font-neuland-grotesk-condensedbold {
+    font-family: 'font-neuland-grotesk-condensedbold', sans-serif;
+}

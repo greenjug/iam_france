@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marlboro IAM France | Teaser</title>
+<link rel="stylesheet" href="fonts.css">
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<style>
+@font-face {
+font-family: 'Hackney';
+src: url('fonts/HackneyPersonalUseOnly.ttf') format('truetype');
+font-weight: normal;
+font-style: normal;
+        }
+html {
+        scroll-behavior: smooth;
+}          
+body {
+margin: 0;
+padding: 0;
+background-color: #000;
+color: #fff;
+min-height: 100vh;
+max-width: 100%;
+text-align: center;
+overflow-x: hidden;
+        }
+.nav {
+        background-color: black;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding-top: 72px;
+        padding-bottom: 15px;
+        text-decoration: none;
+        position: relative;
+        z-index: 10;
+}
+.nav-item {
+        font-family: 'font-neuland-grotesk-light', sans-serif;
+        color: white;
+        margin-left: 3%;
+        margin-right: 3%;
+        text-decoration: none;
+        cursor: pointer;
+        font-size: 24px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+}
+.nav-item:hover {
+        color: #ff0000;
+}
+.banner-section {
+        width: 100%;
+        min-height: 100vh;
+        position: relative;
+        overflow: hidden;
+}
+.main-container {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: center;
+        width: 100%;
+        min-height: calc(100vh - 60px);
+        position: relative;
+        padding: 0;
+        padding-top: 90px;
+        overflow: visible;
+}
+.history-section {
+        width: 100%;
+        min-height: 100vh;
+        padding: 120px 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        background-color: #000;
+        box-sizing: border-box;
+}
+.history-section-title {
+        font-family: 'font-neuland-grotesk-condensedregular', sans-serif;
+        font-size: 80px;
+        color: #fff;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin-bottom: 60px;
+        font-weight: 300;
+        text-align: center;
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+}
+.banner-left {
+        position: absolute;
+        left: 50%;
+        top: calc(40vh + 20px);
+        transform: translate(-100%, -50%);
+        margin-left: -200px;
+        width: auto;
+        height: auto;
+        z-index: 1;
+        opacity: 0;
+        animation: bannerFadeInUpLeft 0.8s ease-out 0.2s forwards;
+}
+.banner-right {
+        position: absolute;
+        right: 50%;
+        top: calc(40vh + 20px);
+        transform: translate(100%, -50%);
+        margin-right: -250px;
+        width: auto;
+        height: auto;
+        z-index: 1;
+        opacity: 0;
+        animation: bannerFadeInUpRight 0.8s ease-out 0.2s forwards;
+}
+@keyframes bannerFadeInUpLeft {
+        0% {
+                opacity: 0;
+                transform: translate(-100%, -45%);
+        }
+        100% {
+                opacity: 1;
+                transform: translate(-100%, -50%);
+        }
+}
+@keyframes bannerFadeInUpRight {
+        0% {
+                opacity: 0;
+                transform: translate(100%, -45%);
+        }
+        100% {
+                opacity: 1;
+                transform: translate(100%, -50%);
+        }
+}
+.banner-left img {
+        width: 462px;
+        height: auto;
+        display: block;
+}
+.banner-right img {
+        width: auto;
+        height: auto;
+        display: block;
+        max-width: none;
+}
+.title-container {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+}
+.title-line-1 {
+        font-family: 'font-neuland-grotesk-condensedregular', sans-serif;
+        font-size: 69px;
+        color: #fff;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin-bottom: 10px;
+        font-weight: 300;
+}
+.title-line-2 {
+        font-family: 'font-neuland-grotesk-condensedregular', sans-serif;
+        font-size: 116px;
+        color: #ff0000;
+        text-transform: uppercase;
+        letter-spacing: 5px;
+        font-weight: bold;
+        margin-bottom: 30px;
+}
+.vertical-bar {
+        width: 2px;
+        height: 200px;
+        margin: 0 auto 30px;
+        position: relative;
+        overflow: hidden;
+}
+.vertical-bar::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 0;
+        background-color: #fff;
+        opacity: 1;
+        animation: verticalBarAnimation 2.8s linear 1s infinite;
+}
+@keyframes verticalBarAnimation {
+        /* Phase 1: Appear from top to bottom - 1 second (0% - ~35.71%) */
+        0% {
+                height: 0;
+                top: 0;
+        }
+        35.71% {
+                height: 200px;
+                top: 0;
+        }
+        /* Phase 2: Wait/Hold - 0.2 seconds (~35.71% - ~42.86%) */
+        42.86% {
+                height: 200px;
+                top: 0;
+        }
+        /* Phase 3: Disappear from top - 1 second (~42.86% - ~78.57%) */
+        78.57% {
+                height: 200px;
+                top: 200px;
+        }
+        /* Phase 4: Wait/Hold - 0.6 seconds (~78.57% - 100%) */
+        100% {
+                height: 200px;
+                top: 200px;
+        }
+}
+.scroll-prompt {
+        font-family: 'font-neuland-grotesk-condensedregular', sans-serif;
+        font-size: 26px;
+        color: #fff;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 40px;
+        opacity: 0;
+        animation: scrollPromptFadeInUp 0.8s ease-out 1s forwards;
+}
+.scroll-arrow {
+        opacity: 0;
+        animation: arrowFadeIn 0.5s ease-out 1.8s forwards, smoothMove 1s ease-in-out 2.3s infinite alternate;
+}
+.scroll-arrow img {
+        width: 22px;
+        height: 19px;
+        display: block;
+}
+@keyframes scrollPromptFadeInUp {
+        0% {
+                opacity: 0;
+                transform: translateY(20px);
+        }
+        100% {
+                opacity: 1;
+                transform: translateY(0);
+        }
+}
+@keyframes arrowFadeIn {
+        0% {
+                opacity: 0;
+        }
+        100% {
+                opacity: 1;
+        }
+}
+@keyframes smoothMove {
+        0% {
+                transform: translateY(0);
+        }
+        100% {
+                transform: translateY(10px);
+        }
+}
+@media (max-width: 1200px) {
+.banner-left,
+.banner-right {
+        max-width: 200px;
+        }
+.title-line-1 {
+        font-size: 2.5rem;
+        }
+.title-line-2 {
+        font-size: 4rem;
+        }
+        }
+@media (max-width: 767.99px) {
+.banner-left,
+.banner-right {
+        max-width: 150px;
+        opacity: 0.6;
+        }
+.title-line-1 {
+        font-size: 1.8rem;
+        letter-spacing: 2px;
+        }
+.title-line-2 {
+        font-size: 3rem;
+        letter-spacing: 3px;
+        }
+.nav-item {
+        font-size: 11px;
+        margin-left: 2%;
+        margin-right: 2%;
+        }
+.scroll-prompt {
+        font-size: 0.9rem;
+        }
+.history-section {
+        padding: 80px 40px;
+        }
+.history-section-title {
+        font-size: 48px;
+        margin-bottom: 40px;
+        }
+        }
+@media (max-width: 480px) {
+.banner-left,
+.banner-right {
+        max-width: 100px;
+        opacity: 0.4;
+        }
+.title-line-1 {
+        font-size: 1.5rem;
+        }
+.title-line-2 {
+        font-size: 2.5rem;
+        }
+.nav-item {
+        font-size: 9px;
+        margin-left: 1%;
+        margin-right: 1%;
+        }
+.history-section {
+        padding: 60px 20px;
+        }
+.history-section-title {
+        font-size: 36px;
+        margin-bottom: 30px;
+        }
+        }
+</style>
+</head>
+<body class="font-neuland-grotesk-light">
+<div class="nav">
+        <a href="#" class="nav-item">WIN PRIZES</a>
+        <a href="#" class="nav-item">ACTIVITIES</a>
+        <a href="#" class="nav-item">LEADERBOARD</a>
+        <a href="#" class="nav-item">LEADS</a>
+</div>
+<section id="banner-section" class="banner-section">
+        <div class="main-container">
+                <div class="banner-left">
+                        <img src="images/banner-1.png" alt="Banner Left">
+                </div>
+                <div class="banner-right">
+                        <img src="images/banner-2.png" alt="Banner Right">
+                </div>
+                <div class="title-container">
+                        <div class="title-line-1">DISCOVER THE<br>HISTORY OF</div>
+                        <div class="title-line-2">MARLBORO</div>
+                        <div class="vertical-bar"></div>
+                        <div class="scroll-prompt">SCROLL DOWN<br>TO START</div>
+                        <div class="scroll-arrow">
+                                <img src="images/down-arrow.svg" alt="Scroll down arrow">
+                        </div>
+                </div>
+        </div>
+</section>
+<section id="history-section" class="history-section">
+        <h2 class="history-section-title">HISTORY OF MARLBORO</h2>
+</section>
+<script>
+        let isScrolling = false;
+        let scrollTimeout = null;
+        const bannerSection = document.getElementById('banner-section');
+        const historySection = document.getElementById('history-section');
+        window.addEventListener('wheel', function(e) {
+                if (isScrolling) {
+                        e.preventDefault();
+                        return;
+                }
+                const bannerRect = bannerSection.getBoundingClientRect();
+                const isInBannerSection = bannerRect.top <= window.innerHeight && bannerRect.bottom > 0;
+                const isScrollingDown = e.deltaY > 0;
+                if (isInBannerSection && isScrollingDown) {
+                        const bannerBottom = bannerRect.bottom;
+                        if (bannerBottom > window.innerHeight * 0.3) {
+                                e.preventDefault();
+                                isScrolling = true;
+                                const historySectionTop = historySection.offsetTop;
+                                window.scrollTo({
+                                        top: historySectionTop,
+                                        behavior: 'smooth'
+                                });
+                                setTimeout(function() {
+                                        isScrolling = false;
+                                }, 1000);
+                        }
+                }
+        }, { passive: false });
+        let touchStartY = 0;
+        let touchEndY = 0;
+        document.addEventListener('touchstart', function(e) {
+                touchStartY = e.changedTouches[0].screenY;
+        }, { passive: true });
+        document.addEventListener('touchend', function(e) {
+                if (isScrolling) return;
+                touchEndY = e.changedTouches[0].screenY;
+                const swipeDown = touchStartY - touchEndY > 50;
+                const bannerRect = bannerSection.getBoundingClientRect();
+                const isInBannerSection = bannerRect.top <= window.innerHeight && bannerRect.bottom > 0;
+                if (swipeDown && isInBannerSection && bannerRect.bottom > window.innerHeight * 0.3) {
+                        isScrolling = true;
+                        const historySectionTop = historySection.offsetTop;
+                        window.scrollTo({
+                                top: historySectionTop,
+                                behavior: 'smooth'
+                        });
+                        setTimeout(function() {
+                                isScrolling = false;
+                        }, 1000);
+                }
+        }, { passive: true });
+</script>
+</body>
+</html>
